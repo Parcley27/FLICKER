@@ -25,6 +25,10 @@ def parseArgs() -> argparse.Namespace:
 
     parser.add_argument("--input", type = Path, required = True,
         help = "Folder containing one or more .h5 files in dataset.h5 schema")
+    parser.add_argument("--tic", type = str, default = None,
+        help = "Restrict inference to a single TIC ID (e.g. a star in the full dataset)")
+    parser.add_argument("--obs", type = str, default = None,
+        help = "Restrict inference to a single observation index within --tic (requires --tic)")
     parser.add_argument("--checkpoint", type = Path, default = defaultCheckpoint,
         help = "Path to the Solo model checkpoint (default: FLICKER/Solo/best.pt)")
     parser.add_argument("--threshold", type = float, default = defaultThreshold,
@@ -76,8 +80,11 @@ class InferenceDataset(torch.utils.data.Dataset):
     label filter so unlabeled TCEs are kept, and skips augmentation.
     """
 
-    def __init__(self, inputDir: Path):
+    def __init__(self, inputDir: Path, ticFilter: str | None = None, obsFilter: str | None = None):
         self.inputDir = inputDir
+
+        if obsFilter is not None and ticFilter is None:
+            raise ValueError("--obs requires --tic; an observation index is only unique within a TIC ID")
 
         files = sorted(inputDir.rglob("*.h5"))
 
@@ -87,14 +94,36 @@ class InferenceDataset(torch.utils.data.Dataset):
         # index: list of (filePath, ticID, obsIdx). Read once at init so __len__ works
         # and __getitem__ can stay light. h5py file handles are opened lazily per worker.
         self.index: list[tuple[Path, str, str]] = []
+        availableTics: set[str] = set()
 
         for filePath in files:
             with h5py.File(filePath, "r") as f:
                 for ticID in f.keys():
+                    availableTics.add(ticID)
+
+                    if ticFilter is not None and ticID != ticFilter:
+                        continue
+
                     group = f[ticID]
 
                     for obsIdx in group.keys():  # type: ignore[union-attr]
+                        if obsFilter is not None and obsIdx != obsFilter:
+                            continue
+
                         self.index.append((filePath, ticID, obsIdx))
+
+        if not self.index:
+            if ticFilter is not None and ticFilter not in availableTics:
+                preview = ", ".join(sorted(availableTics)[:10])
+                raise FileNotFoundError(
+                    f"TIC ID {ticFilter!r} not found under {inputDir}. "
+                    f"{len(availableTics)} TIC(s) available, e.g.: {preview}"
+                )
+
+            if obsFilter is not None:
+                raise FileNotFoundError(f"No observation {obsFilter!r} found for TIC ID {ticFilter!r} under {inputDir}")
+
+            raise FileNotFoundError(f"No TCEs matched the given filters under {inputDir}")
 
         self._handles: dict[Path, h5py.File] = {}
 
@@ -102,7 +131,7 @@ class InferenceDataset(torch.utils.data.Dataset):
         return len(self.index)
 
     def __del__(self):
-        for handle in self._handles.values():
+        for handle in getattr(self, "_handles", {}).values():
             try:
                 handle.close()
 
@@ -284,12 +313,16 @@ def main() -> int:
     print(f"Threshold: {args.threshold}")
     print(f"Input: {args.input}")
 
+    if args.tic is not None:
+        target = f"TIC {args.tic}" + (f", obs {args.obs}" if args.obs is not None else "")
+        print(f"Filter: {target}")
+
     print("Indexing input folder...")
 
     try:
-        dataset = InferenceDataset(args.input)
+        dataset = InferenceDataset(args.input, ticFilter = args.tic, obsFilter = args.obs)
 
-    except FileNotFoundError as exception:
+    except (FileNotFoundError, ValueError) as exception:
         print(f"ERROR: {exception}")
 
         return 1
