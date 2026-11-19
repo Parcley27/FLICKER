@@ -1,0 +1,42 @@
+FLICKER Solo predictions
+Generated:   2026-06-01T18:34:38
+Checkpoint:  /Users/pierceoxley/Documents/Coding/FLICKER/FLICKER/Solo/best.pt
+Input:       example
+Device:      cpu
+Threshold:   0.29
+TCE count:   2926
+File count:  1
+
+Predicted class distribution:
+  E:    535  ( 18.3%)
+  S:     23  (  0.8%)
+  B:    387  ( 13.2%)
+  J:   1981  ( 67.7%)
+
+E predictions forced by threshold (P_E >= 0.29, argmax != E): 127
+
+Top 20 highest-P(E) TCEs:
+  rank      P_E  pred  ticID           obsIdx    sourceFile
+     1   0.9933     E  28157482        0         dataset.h5
+     2   0.9896     E  446549905       0         dataset.h5
+     3   0.9883     E  278410967       0         dataset.h5
+     4   0.9882     E  410389636       0         dataset.h5
+     5   0.9879     E  364537633       0         dataset.h5
+     6   0.9875     E  365489252       0         dataset.h5
+     7   0.9862     E  232629077       0         dataset.h5
+     8   0.9853     E  304444218       0         dataset.h5
+     9   0.9853     E  380618779       0         dataset.h5
+    10   0.9851     E  391752891       0         dataset.h5
+    11   0.9850     E  1980250258      0         dataset.h5
+    12   0.9847     E  441739153       0         dataset.h5
+    13   0.9832     E  341364505       0         dataset.h5
+    14   0.9831     E  2003155929      0         dataset.h5
+    15   0.9819     E  425549135       0         dataset.h5
+    16   0.9817     E  44531655        0         dataset.h5
+    17   0.9817     E  423477408       0         dataset.h5
+    18   0.9814     E  242799145       0         dataset.h5
+    19   0.9814     E  349273300       0         dataset.h5
+    20   0.9813     E  21189379        0         dataset.h5
+
+Per-source-file TCE counts:
+    2926  dataset.h5

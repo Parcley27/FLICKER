@@ -1,0 +1,23 @@
+FLICKER Solo predictions
+Generated:   2026-06-01T17:53:50
+Checkpoint:  /Users/pierceoxley/Documents/Coding/FLICKER/FLICKER/Solo/best.pt
+Input:       FLICKER/Solo/example
+Device:      cpu
+Threshold:   0.29
+TCE count:   1
+File count:  1
+
+Predicted class distribution:
+  E:      1  (100.0%)
+  S:      0  (  0.0%)
+  B:      0  (  0.0%)
+  J:      0  (  0.0%)
+
+E predictions forced by threshold (P_E >= 0.29, argmax != E): 0
+
+Top 20 highest-P(E) TCEs:
+  rank      P_E  pred  ticID           obsIdx    sourceFile
+     1   0.9797     E  188989177       0         dataset.h5
+
+Per-source-file TCE counts:
+       1  dataset.h5

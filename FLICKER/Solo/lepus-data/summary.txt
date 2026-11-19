@@ -1,0 +1,11 @@
+* Summary *
+Total: 2930, Processed: 2926 (99.9%), Skipped: 4 (0.1%)
+  Exoplanet: 293 (10.0%)
+  Single Transit: 36 (1.2%)
+  Binary System: 170 (5.8%)
+  Junk: 2363 (80.8%)
+  Not Sure: 27 (0.9%)
+  Unlabeled: 37 (1.3%)
+Output file size: 29.26 MB / 0.03 GB
+Total processing time: 441.13 seconds
+Averaged 1.08 seconds per TCE (worker time)
