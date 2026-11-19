@@ -45,7 +45,7 @@ logging.basicConfig(
 
 # less verbosity from lightkurve and astropy over small data loading issues (should cover <~1 pct)
 warnings.filterwarnings("ignore", message=".*tpfmodel.*")
-logging.getLogger("lightkurve").setLevel(logging.WARNING)
+logging.getLogger("lightkurve").setLevel(logging.ERROR)
 logging.getLogger("astropy").setLevel(logging.ERROR)
 
 logger = logging.getLogger(__name__)
