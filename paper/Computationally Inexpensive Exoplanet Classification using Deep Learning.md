@@ -355,39 +355,39 @@ The three models, Solo, Baritone, and Soprano achieve recall rates of 91.4%, 92.
 
 ## References
 
-\[1\] NASA TESS Science Support Center, "What is TESS?," *HEASARC*. \[Online\]. Available: https://heasarc.gsfc.nasa.gov/docs/tess/what-is-tess.html.
+\[1\] NASA TESS Science Support Center, "What is TESS?," *HEASARC*. Accessed: May 22, 2026. \[Online\]. Available: https://heasarc.gsfc.nasa.gov/docs/tess/what-is-tess.html
 
-\[2\] MIT TESS Team, "Mission Overview," *TESS \- MIT*. \[Online\]. Available: https://tess.mit.edu/science/.
+\[2\] MIT TESS Team, "Mission Overview," *TESS \- MIT*. Accessed: May 22, 2026. \[Online\]. Available: https://tess.mit.edu/science/
 
-\[3\] E. Tey *et al.*, "Identifying Exoplanets with Deep Learning. V. Improved Light-curve Classification for TESS Full-frame Image Observations," *The Astronomical Journal*, vol. 165, no. 3, art. 95, Feb. 2023\. doi: 10.3847/1538-3881/acad85.
+\[3\] E. Tey *et al.*, "Identifying Exoplanets with Deep Learning. V. Improved Light-curve Classification for TESS Full-frame Image Observations," *The Astronomical Journal*, vol. 165, no. 3, Art. no. 95, Mar. 2023, doi: 10.3847/1538-3881/acad85.
 
-\[4\] C. X. Huang et al., "Photometry of 10 million stars from the first two years of TESS full frame images: part I," Research Notes of the AAS, vol. 4, no. 9, p. 204, 2020\.
+\[4\] C. X. Huang *et al.*, "Photometry of 10 Million Stars from the First Two Years of TESS Full Frame Images: Part I," *Research Notes of the AAS*, vol. 4, no. 11, Art. no. 204, Nov. 2020, doi: 10.3847/2515-5172/abca2e.
 
-\[5\] M. Kunimoto *et al.*, "Quick-look Pipeline Lightcurves for 9.1 Million Stars Observed over the First Year of the TESS Extended Mission," *Research Notes of the AAS*, vol. 5, no. 10, art. 234, Oct. 2021\. doi: 10.3847/2515-5172/ac2ef0.
+\[5\] M. Kunimoto *et al.*, "Quick-look Pipeline Lightcurves for 9.1 Million Stars Observed over the First Year of the TESS Extended Mission," *Research Notes of the AAS*, vol. 5, no. 10, Art. no. 234, Oct. 2021, doi: 10.3847/2515-5172/ac2ef0.
 
-\[6\] S. D. McCauliff *et al.*, "Automatic Classification of Kepler Planetary Transit Candidates," *The Astrophysical Journal*, vol. 806, no. 1, art. 6, 2015\. doi: 10.1088/0004-637X/806/1/6.
+\[6\] S. D. McCauliff *et al.*, "Automatic Classification of Kepler Planetary Transit Candidates," *The Astrophysical Journal*, vol. 806, no. 1, Art. no. 6, Jun. 2015, doi: 10.1088/0004-637X/806/1/6.
 
-\[7\] S. E. Thompson *et al.*, "Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog with Measured Completeness and Reliability Based on Data Release 25," *The Astrophysical Journal Supplement Series*, vol. 235, no. 2, art. 38, 2018\. doi: 10.3847/1538-4365/aab4f9.
+\[7\] S. E. Thompson *et al.*, "Planetary Candidates Observed by Kepler. VIII. A Fully Automated Catalog with Measured Completeness and Reliability Based on Data Release 25," *The Astrophysical Journal Supplement Series*, vol. 235, no. 2, Art. no. 38, Apr. 2018, doi: 10.3847/1538-4365/aab4f9.
 
-\[8\] L. Yu *et al.*, "Identifying Exoplanets with Deep Learning III: Automated Triage and Vetting of TESS Candidates," *The Astronomical Journal*, vol. 158, no. 1, art. 25, 2019\. doi: 10.3847/1538-3881/ab21d6.
+\[8\] L. Yu *et al.*, "Identifying Exoplanets with Deep Learning. III. Automated Triage and Vetting of TESS Candidates," *The Astronomical Journal*, vol. 158, no. 1, Art. no. 25, Jul. 2019, doi: 10.3847/1538-3881/ab21d6.
 
-\[9\] NASA TESS Science Support Center, "TESS Data Products," *HEASARC*. \[Online\]. Available: https://heasarc.gsfc.nasa.gov/docs/tess/data-products.html.
+\[9\] NASA TESS Science Support Center, "TESS Data Products," *HEASARC*. Accessed: Apr. 30, 2026. \[Online\]. Available: https://heasarc.gsfc.nasa.gov/docs/tess/data-products.html
 
-\[10\] G. Kovács, S. Zucker, and T. Mazeh, "A box-fitting algorithm in the search for periodic transits," Astronomy & Astrophysics, vol. 391, pp. 369-377, 2002\. doi:10.1051/0004-6361:20020802
+\[10\] G. Kovács, S. Zucker, and T. Mazeh, "A box-fitting algorithm in the search for periodic transits," *Astronomy & Astrophysics*, vol. 391, no. 1, pp. 369–377, Aug. 2002, doi: 10.1051/0004-6361:20020802.
 
-\[11\] C. J. Shallue and A. Vanderburg, "Identifying Exoplanets with Deep Learning: A Five-planet Resonant Chain around Kepler-80 and an Eighth Planet around Kepler-90," *The Astronomical Journal*, vol. 155, no. 2, art. 94, 2018\. doi: 10.3847/1538-3881/aa9e09.
+\[11\] C. J. Shallue and A. Vanderburg, "Identifying Exoplanets with Deep Learning: A Five-planet Resonant Chain around Kepler-80 and an Eighth Planet around Kepler-90," *The Astronomical Journal*, vol. 155, no. 2, Art. no. 94, Feb. 2018, doi: 10.3847/1538-3881/aa9e09.
 
-\[12\] Lightkurve Collaboration, "Lightkurve: A friendly package for Kepler & TESS time series analysis in Python," GitHub repository. \[Online\]. Available: https://github.com/lightkurve/lightkurve.
+\[12\] Lightkurve Collaboration *et al.*, "Lightkurve: Kepler and TESS time series analysis in Python," *Astrophysics Source Code Library*, record ascl:1812.013, Dec. 2018. Accessed: Apr. 30, 2026. \[Online\]. Available: https://github.com/lightkurve/lightkurve
 
-\[13\] M. Hippke, T. J. David, G. D. Mulders, and R. Heller, "Wotan: Comprehensive Time-series Detrending in Python," *The Astronomical Journal*, vol. 158, no. 4, art. 143, Sep. 2019\. doi: 10.3847/1538-3881/ab3984.
+\[13\] M. Hippke, T. J. David, G. D. Mulders, and R. Heller, "Wotan: Comprehensive Time-series Detrending in Python," *The Astronomical Journal*, vol. 158, no. 4, Art. no. 143, Oct. 2019, doi: 10.3847/1538-3881/ab3984.
 
-\[14\] D. P. Kingma and J. Ba, "Adam: A Method for Stochastic Optimization," in Proc. 3rd Int. Conf. Learning Representations (ICLR), San Diego, CA, 2015\. arXiv:1412.6980
+\[14\] D. P. Kingma and J. Ba, "Adam: A Method for Stochastic Optimization," in *Proc. 3rd Int. Conf. Learning Representations (ICLR)*, San Diego, CA, USA, May 2015. arXiv:1412.6980.
 
-\[15\] A. Paszke *et al.*, "PyTorch: An Imperative Style, High-Performance Deep Learning Library," in *Proc. Advances in Neural Information Processing Systems (NeurIPS)*, 2019\. doi: 10.48550/arXiv.1912.01703.
+\[15\] A. Paszke *et al.*, "PyTorch: An Imperative Style, High-Performance Deep Learning Library," in *Proc. Advances in Neural Information Processing Systems (NeurIPS)*, vol. 32, Vancouver, BC, Canada, Dec. 2019, pp. 8024–8035. arXiv:1912.01703.
 
-\[16\] G. M. Kennedy and S. J. Kenyon, "Planet Formation around Stars of Various Masses: The Snow Line and the Frequency of Giant Planets," *The Astrophysical Journal*, vol. 673, no. 1, p. 502, Jan. 2008, doi: 10.1086/524130.
+\[16\] G. M. Kennedy and S. J. Kenyon, "Planet Formation around Stars of Various Masses: The Snow Line and the Frequency of Giant Planets," *The Astrophysical Journal*, vol. 673, no. 1, pp. 502–512, Jan. 2008, doi: 10.1086/524130.
 
-\[17\] M. Kunimoto *et al.*, "LEO-Vetter: Fully Automated Flux- and Pixel-level Vetting of TESS Planet Candidates to Support Occurrence Rates," *The Astronomical Journal*, vol. 170, no. 5, art. 280, Nov. 2025\. doi: 10.3847/1538-3881/ae070a.
+\[17\] M. Kunimoto *et al.*, "LEO-Vetter: Fully Automated Flux- and Pixel-level Vetting of TESS Planet Candidates to Support Occurrence Rates," *The Astronomical Journal*, vol. 170, no. 5, Art. no. 280, Nov. 2025, doi: 10.3847/1538-3881/ae070a.
 
 ## Appendix
 
